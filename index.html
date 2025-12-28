@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HygieneScore - Your Food Safety Leaderboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Hygiene Hero 🍽️</div>
+        <nav>
+            <a href="#leaderboard">Leaderboard</a>
+            <a href="#about">About</a>
+            <a href="#" class="login-btn">Login / Register</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        
+        <section id="leaderboard" class="section-card">
+            <h2>🥇 Area Hygiene Leaderboard</h2>
+            <p>Search and discover the cleanest street food in your locality.</p>
+
+            <div class="search-bar">
+                <input type="text" placeholder="Search by City or Area Name (e.g., Salt Lake,New Town,Bidhannagar)">
+                <button><i class="fas fa-search"></i> Search</button>
+            </div>
+
+            <div class="leaderboard-list">
+                <article class="stall-card">
+                    <div class="rank-badge">#1</div>
+                    <div class="stall-info">
+                        <h3>At Box</h3>
+                        <p class="address"><i class="fas fa-map-marker-alt"></i> Bangaon-Kulpi Rd,Sec-B,Tangra</p>
+                        <div class="tags">
+                            <span class="tag verified"><i class="fas fa-check-circle"></i> Verified Owner</span>
+                        </div>
+                    </div>
+                    <div class="score-summary">
+                        <div class="overall-score">4.0 <span>/ 5.0</span></div>
+                        <div class="score-label">Hygiene Score</div>
+                    </div>
+                    <a href="#stall-profile-demo" class="view-btn">View Details & Ratings</a>
+                </article>
+
+                <article class="stall-card">
+                    <div class="rank-badge">#2</div>
+                    <div class="stall-info">
+                        <h3>Safe Grain Cafe&Bakery</h3>
+                        <p class="address"><i class="fas fa-map-marker-alt"></i> Shilpangan,Ground Floor Hall LB 1,Sec-3,Bidhanagar</p>
+                    </div>
+                    <div class="score-summary">
+                        <div class="overall-score medium-score">4.1 <span>/ 5.0</span></div>
+                        <div class="score-label">Hygiene Score</div>
+                    </div>
+                    <a href="#stall-profile-demo" class="view-btn">View Details & Ratings</a>
+                </article>
+            </div>
+            
+            <button class="add-stall-btn"><i class="fas fa-plus-circle"></i> Add a New Stall or Rating</button>
+        </section>
+
+
+        <section id="stall-profile-demo" class="section-card stall-profile-view">
+            <h1 class="stall-title">Snacks Hub<span class="verified-icon"><i class="fas fa-check-circle"></i> Verified</span></h1>
+            <p class="stall-address"><i class="fas fa-map-marker-alt"></i> AL-4,AL Block,Sector-II,Bidhannagar</p>
+
+            <div class="profile-grid">
+                <div class="hygiene-summary">
+                    <div class="big-score">4.8 <span>/ 5.0</span></div>
+                    <p class="score-message">Excellent community hygiene rating based on 78 reviews.</p>
+                    <button class="rate-btn"><i class="fas fa-star"></i> Submit Your Rating</button>
+                </div>
+                
+                <div class="score-breakdown">
+                    <h3>Individual Factor Scores</h3>
+                    <div class="factor-list">
+                        <div class="factor">
+                            <span>Water Quality</span>
+                            <span class="factor-score">4.6 <i class="fas fa-tint"></i></span>
+                        </div>
+                        <div class="factor">
+                            <span>Masks Usage</span>
+                            <span class="factor-score">4.9 <i class="fas fa-head-side-mask"></i></span>
+                        </div>
+                        <div class="factor">
+                            <span>Gloves Usage</span>
+                            <span class="factor-score">4.9 <i class="fas fa-hand-paper"></i></span>
+                        </div>
+                        <div class="factor">
+                            <span>Cleanliness</span>
+                            <span class="factor-score">4.7 <i class="fas fa-broom"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-section">
+                <h3>Customer Reviews & Photos (78)</h3>
+                
+                <article class="review-card">
+                    <div class="review-header">
+                        <span class="reviewer">User: Donald Trump</span>
+                        <span class="review-date">2 days ago</span>
+                    </div>
+                    <p class="review-text">"Staff was diligent about wearing gloves and the prep area looked spotless! Great food and great hygiene."</p>
+                    <div class="review-photo">
+                        <img src="placeholder-food-stall.jpg" alt="Photo of stall" class="placeholder-img">
+                    </div>
+                </article>
+
+                <article class="review-card">
+                    <div class="review-header">
+                        <span class="reviewer">User: Vladimir Putin</span>
+                        <span class="review-date">1 week ago</span>
+                    </div>
+                    <p class="review-text">"Slight issue with water drainage, but overall cleanliness was impressive. Good masking by everyone."</p>
+                </article>
+            </div>
+
+            <div class="qr-code-note">
+                <p>Stall Owners: Generate your score QR code and paste it in your stall</p>
+                <button class="owner-btn"><i class="fas fa-qrcode"></i> Owner Portal / Generate QR</button>
+            </div>
+            
+        </section>
+        
+    </main>
+
+</body>
+</html>
