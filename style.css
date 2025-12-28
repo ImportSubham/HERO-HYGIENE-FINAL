@@ -1,0 +1,473 @@
+/* Base Styles */
+:root {
+    --primary-color: #0cab41; /* Trustworthy Blue */
+    --secondary-color: #065624; /* Hygiene Green */
+    --background-color: #f4f7fa;
+    --card-color: #ffffff;
+    --text-color: #333;
+    --border-color: #e0e6ed;
+    --score-high: #13e440;
+    --score-medium: #ffc107;
+    --score-low: #dc3545;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: var(--card-color);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.navbar a {
+    color: var(--text-color);
+    text-decoration: none;
+    padding: 8px 15px;
+    margin-left: 10px;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: var(--primary-color);
+}
+
+.login-btn {
+    background-color: var(--primary-color);
+    color: white !important;
+    border-radius: 5px;
+    padding: 8px 15px;
+}
+
+/* Main Container */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+.section-card {
+    background-color: var(--card-color);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    margin-bottom: 30px;
+}
+
+/* Search Bar */
+.search-bar {
+    display: flex;
+    margin: 20px 0;
+}
+
+.search-bar input {
+    flex-grow: 1;
+    padding: 12px 15px;
+    border: 2px solid var(--border-color);
+    border-radius: 8px 0 0 8px;
+    font-size: 16px;
+}
+
+.search-bar button {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.search-bar button:hover {
+    background-color: #1a71cf;
+}
+
+/* Leaderboard List */
+.leaderboard-list {
+    display: grid;
+    gap: 20px;
+}
+
+.stall-card {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: #fafafa;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.stall-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.rank-badge {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--primary-color);
+    width: 50px;
+    text-align: center;
+    margin-right: 15px;
+}
+
+.stall-info {
+    flex-grow: 1;
+}
+
+.stall-info h3 {
+    margin-bottom: 5px;
+    color: var(--primary-color);
+}
+
+.address i {
+    color: #6c757d;
+    margin-right: 5px;
+}
+
+.tags .tag {
+    font-size: 0.75rem;
+    padding: 3px 8px;
+    border-radius: 4px;
+    margin-right: 5px;
+    font-weight: 600;
+}
+
+.tag.verified {
+    background-color: #e6f7e9;
+    color: var(--secondary-color);
+}
+
+.score-summary {
+    text-align: right;
+    margin-left: 20px;
+    padding: 0 15px;
+}
+
+.overall-score {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--score-high);
+}
+
+.overall-score.medium-score {
+    color: var(--score-medium);
+}
+
+.overall-score span {
+    font-size: 1rem;
+    font-weight: normal;
+    color: #6c757d;
+}
+
+.score-label {
+    font-size: 0.8rem;
+    color: #6c757d;
+    margin-top: -5px;
+}
+
+.view-btn {
+    text-decoration: none;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    margin-left: 15px;
+    transition: background-color 0.3s;
+}
+
+.add-stall-btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    background-color: var(--secondary-color);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.add-stall-btn:hover {
+    background-color: #1e7e34;
+}
+
+
+/* Stall Profile View */
+.stall-profile-view {
+    padding: 40px;
+}
+
+.stall-title {
+    color: var(--primary-color);
+    margin-bottom: 5px;
+}
+
+.verified-icon {
+    font-size: 1rem;
+    color: var(--secondary-color);
+    margin-left: 10px;
+}
+
+.stall-address {
+    color: #6c757d;
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+}
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 30px;
+    margin-bottom: 30px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.hygiene-summary {
+    text-align: center;
+    border-right: 1px solid var(--border-color);
+    padding-right: 20px;
+}
+
+.big-score {
+    font-size: 4rem;
+    font-weight: bold;
+    color: var(--score-high);
+}
+
+.big-score span {
+    font-size: 1.5rem;
+    font-weight: normal;
+    color: #6c757d;
+}
+
+.score-message {
+    font-style: italic;
+    color: #6c757d;
+    margin: 10px 0 20px 0;
+}
+
+.rate-btn {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s;
+}
+
+.rate-btn:hover {
+    background-color: #0056b3;
+}
+
+.score-breakdown h3 {
+    margin-bottom: 15px;
+    color: var(--text-color);
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 5px;
+    display: inline-block;
+}
+
+.factor-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.factor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f0f8ff;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: 500;
+    border-left: 5px solid var(--primary-color);
+}
+
+.factor-score {
+    font-weight: bold;
+    color: var(--score-high);
+}
+
+.factor-score i {
+    margin-left: 5px;
+    color: var(--primary-color);
+}
+
+
+/* Review Section */
+.review-section h3 {
+    margin-bottom: 20px;
+    color: var(--primary-color);
+}
+
+.review-card {
+    border: 1px solid var(--border-color);
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    background-color: #fff;
+}
+
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.reviewer {
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.review-date {
+    color: #6c757d;
+}
+
+.review-text {
+    margin-bottom: 10px;
+}
+
+.review-photo {
+    max-width: 150px;
+    max-height: 150px;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.placeholder-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* QR Code Section */
+.qr-code-note {
+    text-align: center;
+    padding: 20px;
+    background-color: #e6f7e9;
+    border: 1px dashed var(--secondary-color);
+    border-radius: 8px;
+    margin-top: 30px;
+}
+
+.qr-code-note p {
+    margin-bottom: 15px;
+    font-weight: 500;
+    color: #1e7e34;
+}
+
+.owner-btn {
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.owner-btn:hover {
+    background-color: #156228;
+}
+
+/* Responsive Design (Mobile First) */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding: 10px 5%;
+    }
+    .navbar nav {
+        margin-top: 10px;
+        text-align: center;
+    }
+    .navbar a {
+        margin: 5px;
+    }
+
+    .container {
+        width: 95%;
+    }
+    
+    .search-bar {
+        flex-direction: column;
+    }
+    
+    .search-bar input, .search-bar button {
+        border-radius: 8px;
+        margin-bottom: 10px;
+    }
+
+    .stall-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .rank-badge {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+    .score-summary {
+        text-align: left;
+        width: 100%;
+        margin: 10px 0;
+        padding: 10px 0;
+        border-top: 1px dashed var(--border-color);
+    }
+    
+    .view-btn {
+        width: 100%;
+        text-align: center;
+        margin-left: 0;
+        margin-top: 10px;
+    }
+    
+    .profile-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hygiene-summary {
+        border-right: none;
+        padding-right: 0;
+        border-bottom: 1px solid var(--border-color);
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+    }
+
+    .factor-list {
+        grid-template-columns: 1fr;
+    }
+}
